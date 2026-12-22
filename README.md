@@ -6,10 +6,6 @@
 ### <div align="center">I'm Lenny, a full-time full-stack developer 👨‍💻 </div>
 
 
-- 🌱 I’m currently learning Golang and Kubernetes
-
-
-- ❓ Ask me about anything related to MERN stack and related technologies
 
 
 <br/>
